@@ -1,16 +1,5 @@
-# Light and Dark Cuts · Product Promotion · MotionGit .motion
+# Template availability changed
 
-Template and full package: https://motiongit.com/@motiongit/motiongit-promo-velocity
-Version: 2.6.6-alpha.6
-Demo available. Check the official page for current download availability.
+This template is currently unavailable as a free public template. Check [MotionGit](https://motiongit.com/@motiongit/motiongit-promo-velocity) for its current status and license.
 
-Declared runtime profile: html-canvas/1.
-Editable inputs are mapped through the template parameter schema and preset to its existing animation project.
-The declared duration policy follows the current content; the package plan determines final timing.
-
-Use this .motion template with my content. Obtain the package from https://motiongit.com/@motiongit/motiongit-promo-velocity, extract or load it as documented, read the included README and referenced guide, reuse my working environment, and follow the package workflow to show an actual preview.
-
-- [Template documentation](README.md)
-- [Chinese documentation](README.zh-CN.md)
-- [Production reference](ASSISTANT.md)
-- [Format](https://motiongit.com/spec)
+[.motion specification](https://motiongit.com/spec)
